@@ -15,6 +15,7 @@ git add
 
 ![Screenshot 2025-02-23 130537](https://github.com/user-attachments/assets/b62f4e8e-4804-4ccd-88c1-ede4230ba5b5)
 
+
 ![Screenshot 2025-02-23 130552](https://github.com/user-attachments/assets/3b0d0ee0-f9f8-4876-af29-95f91709acd4)
 
 
@@ -22,9 +23,11 @@ git add
 
 
 4.git branch name change
+
 ![Screenshot 2025-02-23 145853](https://github.com/user-attachments/assets/5755b4c9-ae88-4a79-ac0f-cf01d12dc130)
 
 5. origin
+
 ![image](https://github.com/user-attachments/assets/98885e67-e2c4-4ba3-8050-16b89fe7bfe2)
 
 6. git push
