@@ -18,8 +18,6 @@ git add
 ![Screenshot 2025-02-23 130552](https://github.com/user-attachments/assets/3b0d0ee0-f9f8-4876-af29-95f91709acd4)
 
 
-![Screenshot 2025-02-23 130614](https://github.com/user-attachments/assets/5564b757-fa7f-41d9-81f1-a9f7987c9ad5)
-
 ![Screenshot 2025-02-23 130614](https://github.com/user-attachments/assets/23b34442-a811-47c4-87c0-d2ac62781ecf)
 
 
