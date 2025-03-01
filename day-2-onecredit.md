@@ -46,6 +46,11 @@
 
 ![image](https://github.com/user-attachments/assets/1e15cf76-8247-4499-a415-a8da68c1e949)
 
+13.docker pull docker/getting-started
+
+![image](https://github.com/user-attachments/assets/cbd5ba32-f51b-4eb7-ba0f-eaf57416c3db)
+
+
 
 
 
