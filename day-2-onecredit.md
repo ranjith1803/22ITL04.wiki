@@ -39,7 +39,15 @@
 ![image](https://github.com/user-attachments/assets/449d4685-5799-48f9-a7f5-133790daf878)
 
 11.docker container ps -a
+
 ![image](https://github.com/user-attachments/assets/f4c26123-6f9c-40c3-b779-89582554388f)
+
+12.docker rm
+
+![image](https://github.com/user-attachments/assets/1e15cf76-8247-4499-a415-a8da68c1e949)
+
+
+
 
 
 
