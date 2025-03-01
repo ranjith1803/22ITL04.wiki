@@ -34,4 +34,8 @@ git add
 
 ![Screenshot 2025-02-23 150003](https://github.com/user-attachments/assets/92909d0b-cf06-43f3-8bb8-2fb5c55dda7e)
 
+7.dockerhub
+
+![image](https://github.com/user-attachments/assets/70c4901c-a9ab-46cd-9b18-f095878f0fce)
+
 
