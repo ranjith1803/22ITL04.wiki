@@ -62,6 +62,10 @@
 
 ![image](https://github.com/user-attachments/assets/d3d2b51a-a2df-479a-993a-42ecdbf2dfac)
 
+17.docker port number 80
+
+![image](https://github.com/user-attachments/assets/97541b52-1004-4cdd-853c-9a3db9f6eba2)
+
 
 
 
