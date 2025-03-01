@@ -21,4 +21,9 @@
 6.docker pull hello world
 
 ![image](https://github.com/user-attachments/assets/dc76e512-b8e6-4867-9795-2276603a6927)
+ 
+7.docker rmi nginx
+ 
+![image](https://github.com/user-attachments/assets/d99c8416-b72c-4f4f-ba94-710388b6658d)
+
 
