@@ -38,4 +38,8 @@
 
 ![image](https://github.com/user-attachments/assets/449d4685-5799-48f9-a7f5-133790daf878)
 
+11.docker container ps -a
+![image](https://github.com/user-attachments/assets/f4c26123-6f9c-40c3-b779-89582554388f)
+
+
 
