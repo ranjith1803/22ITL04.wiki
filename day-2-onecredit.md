@@ -9,3 +9,7 @@
 3.dovker version
  
 ![image](https://github.com/user-attachments/assets/23720c94-4345-4423-a7e0-0b20b57bcd3c)
+
+4.docker images
+
+![image](https://github.com/user-attachments/assets/78c2a2dc-aa3a-404b-ba43-6a85fe73f63a)
