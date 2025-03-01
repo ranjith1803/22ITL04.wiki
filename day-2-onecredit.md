@@ -13,3 +13,7 @@
 4.docker images
 
 ![image](https://github.com/user-attachments/assets/78c2a2dc-aa3a-404b-ba43-6a85fe73f63a)
+
+5.docker pull nginx
+
+![image](https://github.com/user-attachments/assets/f4088b88-25cb-4677-bafb-313ef05cf6c4)
