@@ -79,7 +79,17 @@
 ![image](https://github.com/user-attachments/assets/beab2967-4719-4699-a0cd-615151d0f0d7)
 
 21.python run
+
 ![image](https://github.com/user-attachments/assets/80cb986c-fcf8-42c3-adee-9982e8a30713)
+
+22.local host
+
+![image](https://github.com/user-attachments/assets/0d38dc66-97e4-4341-a47a-78265af72a2e)
+
+23.localhost
+
+![image](https://github.com/user-attachments/assets/9173d50f-fad3-438c-b764-abf2f54fa92e)
+
 
 
 
