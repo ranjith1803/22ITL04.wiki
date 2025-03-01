@@ -78,6 +78,9 @@
 
 ![image](https://github.com/user-attachments/assets/beab2967-4719-4699-a0cd-615151d0f0d7)
 
+21.python run
+![image](https://github.com/user-attachments/assets/80cb986c-fcf8-42c3-adee-9982e8a30713)
+
 
 
 
