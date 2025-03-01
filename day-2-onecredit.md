@@ -70,11 +70,11 @@
 
 ![image](https://github.com/user-attachments/assets/3ddfa1ca-b1a8-464a-bbf1-00ed42e5dd55)
 
-14.docker login
+19.docker login
 
 ![image](https://github.com/user-attachments/assets/9ad94f42-d1c6-4b84-ba73-2591bff5adff)
 
-15.docker logout
+20.docker logout
 
 ![image](https://github.com/user-attachments/assets/beab2967-4719-4699-a0cd-615151d0f0d7)
 
