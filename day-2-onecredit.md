@@ -66,6 +66,10 @@
 
 ![image](https://github.com/user-attachments/assets/97541b52-1004-4cdd-853c-9a3db9f6eba2)
 
+18.docker run -d -p
+
+![image](https://github.com/user-attachments/assets/445eddd6-6813-4594-b0e6-775a2051052c)
+
 
 
 
