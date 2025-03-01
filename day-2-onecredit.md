@@ -34,3 +34,8 @@
 
 ![image](https://github.com/user-attachments/assets/1898342f-1d24-4db9-ba1e-1556a8ea3d51)
 
+10.docker container ps
+
+![image](https://github.com/user-attachments/assets/449d4685-5799-48f9-a7f5-133790daf878)
+
+
