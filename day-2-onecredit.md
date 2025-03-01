@@ -17,3 +17,8 @@
 5.docker pull nginx
 
 ![image](https://github.com/user-attachments/assets/f4088b88-25cb-4677-bafb-313ef05cf6c4)
+
+6.docker pull hello world
+
+![image](https://github.com/user-attachments/assets/dc76e512-b8e6-4867-9795-2276603a6927)
+
