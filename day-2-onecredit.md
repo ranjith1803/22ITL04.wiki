@@ -30,3 +30,7 @@
 
 ![image](https://github.com/user-attachments/assets/3606d21c-f23e-4943-a55d-5c3112a76003)
 
+9.docker container ls
+
+![image](https://github.com/user-attachments/assets/1898342f-1d24-4db9-ba1e-1556a8ea3d51)
+
