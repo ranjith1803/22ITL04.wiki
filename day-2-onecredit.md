@@ -54,6 +54,10 @@
 
 ![image](https://github.com/user-attachments/assets/602d9243-fcfe-42a8-ac49-890032d80fa9)
 
+15 docker run docker/getting-started
+
+![image](https://github.com/user-attachments/assets/676e249d-c125-485b-86e1-c5dbd61db1ce)
+
 
 
 
