@@ -58,6 +58,10 @@
 
 ![image](https://github.com/user-attachments/assets/676e249d-c125-485b-86e1-c5dbd61db1ce)
 
+16.docker container ps
+
+![image](https://github.com/user-attachments/assets/d3d2b51a-a2df-479a-993a-42ecdbf2dfac)
+
 
 
 
