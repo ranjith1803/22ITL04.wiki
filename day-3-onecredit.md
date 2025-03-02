@@ -12,5 +12,6 @@
 
 4 create compose.yml
 
-![Uploading image.png…]()
+![image](https://github.com/user-attachments/assets/065041d2-3cbd-438b-910b-50d479ffa1f8)
+
 
