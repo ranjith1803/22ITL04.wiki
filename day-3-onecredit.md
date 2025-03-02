@@ -10,3 +10,7 @@
 
 ![image](https://github.com/user-attachments/assets/a17eccae-c769-4884-851e-23268309918f)
 
+4 create compose.yml
+
+![Uploading image.png…]()
+
