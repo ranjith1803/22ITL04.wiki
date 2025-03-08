@@ -8,3 +8,10 @@ ML
 
 ![image](https://github.com/user-attachments/assets/a1a01db9-c8bf-4a84-8a06-6c9954c9ba6b)
 
+3.docker file
+
+![image](https://github.com/user-attachments/assets/6a5a74fa-68c3-49a2-bf2e-7b73e42bbcfa)
+
+
+
+
