@@ -24,6 +24,11 @@ ML
 
 ![image](https://github.com/user-attachments/assets/01feab89-dcb3-48a8-b5fe-3a191f830c05)
 
+7.docker-pipeline.yml
+
+![image](https://github.com/user-attachments/assets/9ab0dedd-d416-4e2c-b0f5-9fda4282a760)
+
+
 
 
 
