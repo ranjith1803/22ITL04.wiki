@@ -4,7 +4,7 @@ ML
 
 ![image](https://github.com/user-attachments/assets/91c6a14d-02cf-477e-b41e-5e5a07332f81)
 
-2.model saved
+2.model saved run
 
 ![image](https://github.com/user-attachments/assets/a1a01db9-c8bf-4a84-8a06-6c9954c9ba6b)
 
